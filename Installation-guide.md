@@ -54,7 +54,7 @@ cd ~/deploy
 ```
 5. Create a key pair for remotely accessing the server during installation. The key pair will be created on your default region.
 ```
-aws ec2 create-key-pair --key-name MyKeyPair --query 'KeyMaterial' --output text | out-file -encoding ascii -filepath MyKeyPair.pem
+aws ec2 create-key-pair --key-name MyKeyPair --query 'KeyMaterial' --output text > MyKeyPair.pem
 ```
 6. Clone BioTuring terraform source code.
 ```
