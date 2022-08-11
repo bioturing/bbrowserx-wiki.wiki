@@ -172,7 +172,7 @@ sudo sh cuda_11.7.1_515.65.01_linux.run
 Run
 ```
 sudo apt update
-sudo apt install nginx apache-utils2
+sudo apt install nginx apache2-utils
 ```
 3. Make sure that /dev/shm size is at least half of physical memory.\
 To change the configuration for /dev/shm, add one line to /etc/fstab. For example, if the system has 128 GB of physical memory:
@@ -343,7 +343,7 @@ sudo systemctl restart docker
 Run
 ```
 sudo apt update
-sudo apt install nginx apache-utils2
+sudo apt install nginx apache2-utils
 ```
 5. Make sure that /dev/shm size is at least half of physical memory.\
 To change the configuration for /dev/shm, add one line to /etc/fstab. For example, if the system has 128 GB of physical memory:
