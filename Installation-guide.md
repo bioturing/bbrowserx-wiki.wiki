@@ -212,7 +212,7 @@ server {
         rewrite  ^/(.*)$  http://yourcompany.com/$1  permanent;
     }
     ssl_certificate /etc/ssl/certs/yourcompany.com.crt;
-    ssl_certificate_key /etc/certs/yourcompany.com.key;
+    ssl_certificate_key /etc/ssl/private/yourcompany.com.key;
     ssl_session_timeout 1d;
     ssl_session_cache shared:SSL:20m;
     ssl_prefer_server_ciphers on;
@@ -383,7 +383,7 @@ server {
         rewrite  ^/(.*)$  http://yourcompany.com/$1  permanent;
     }
     ssl_certificate /etc/ssl/certs/yourcompany.com.crt;
-    ssl_certificate_key /etc/certs/yourcompany.com.key;
+    ssl_certificate_key /etc/ssl/private/yourcompany.com.key;
     ssl_session_timeout 1d;
     ssl_session_cache shared:SSL:20m;
     ssl_prefer_server_ciphers on;
