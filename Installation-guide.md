@@ -239,12 +239,6 @@ server {
         proxy_intercept_errors on;
         error_page 404 /404_not_found;
     }
-    location = / {
-        rewrite ^(.*)$ /home$1 permanent;
-        proxy_pass http://127.0.0.1:3000/;
-        proxy_intercept_errors on;
-        error_page 404 /404_not_found;
-    }
     location / {
         proxy_pass http://127.0.0.1:3000/;
         proxy_intercept_errors on;
@@ -407,12 +401,6 @@ server {
         auth_basic "Private Property";
         auth_basic_user_file /etc/nginx/.htpasswd;
         proxy_pass http://127.0.0.1:3000/t2d_admin_server/;
-        proxy_intercept_errors on;
-        error_page 404 /404_not_found;
-    }
-    location = / {
-        rewrite ^(.*)$ /home$1 permanent;
-        proxy_pass http://127.0.0.1:3000/;
         proxy_intercept_errors on;
         error_page 404 /404_not_found;
     }
