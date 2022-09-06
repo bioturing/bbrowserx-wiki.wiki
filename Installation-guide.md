@@ -160,6 +160,11 @@ This section includes instructions for deploying BBrowserX on supported Ubuntu 2
 For other OSes installations, please contact us.\
 **Note**: We suggest starting from scratch to avoid package/driver conflicts.
 
+0. Pre-installation:
+```
+sudo apt update && sudo apt upgrade -y
+sudo apt install build-essential curl gnupg lsb-release ca-certificates xfsprogs -y
+
 1. Install NVIDIA CUDA Toolkit 11.7.
 
 Run the commands below to install NVIDIA CUDA Toolkit 11.7 on Ubuntu 20.04.x:
@@ -308,6 +313,12 @@ After that, BBrowserX is up and running. The platform can be accessed at https:/
 This section includes instructions for deploying BBrowserX on supported Ubuntu 20.04.x using docker.\
 For other OSes installations, please contact us.\
 **Note**: We suggest starting from scratch to avoid package/driver conflicts.
+
+0. Pre-installation:
+```
+sudo apt update && sudo apt upgrade -y
+sudo apt install build-essential curl gnupg lsb-release ca-certificates xfsprogs -y
+```
 
 1. Install NVIDIA CUDA Toolkit 11.7.
 
