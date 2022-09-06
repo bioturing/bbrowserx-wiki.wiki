@@ -164,6 +164,7 @@ For other OSes installations, please contact us.\
 ```
 sudo apt update && sudo apt upgrade -y
 sudo apt install build-essential curl gnupg lsb-release ca-certificates xfsprogs -y
+```
 
 1. Install NVIDIA CUDA Toolkit 11.7.
 
