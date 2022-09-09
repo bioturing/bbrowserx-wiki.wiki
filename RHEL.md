@@ -36,12 +36,12 @@ If you are using CentOS 7 / RHEL 7, start from 6.1. If you are using CentOS 8 / 
 
 
 6.1 Run:
+```
+sudo vi /etc/yum.repos.d/docker-ce.repo
+```
 
 
-```sudo vi /etc/yum.repos.d/docker-ce.repo```
 6.2 Add the following contents to the `docker-ce.repo` file:
-
-
 ```
 [centos-extras]
 name=Centos extras - $basearch
@@ -50,9 +50,9 @@ enabled=1
 gpgcheck=1
 gpgkey=http://centos.org/keys/RPM-GPG-KEY-CentOS-7
 ```
+
+
 6.3 Run:
-
-
 ```
 sudo yum install -y slirp4netns fuse-overlayfs container-selinux
 ```
