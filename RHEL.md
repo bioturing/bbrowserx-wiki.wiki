@@ -6,7 +6,7 @@ sudo yum upgrade -y
 
 2. Update kernel (For NVIDIA CUDA Toolkit installation)
 ```
-sudo yum install kernel-devel-$(uname -r) kernel-headers-$(uname -r)
+sudo yum install -y kernel-devel-$(uname -r) kernel-headers-$(uname -r)
 ```
 
 3. Install Development tools (For gcc, cc)
@@ -16,8 +16,8 @@ sudo yum groupinstall 'Development Tools'
 
 4. Install wget, curl
 ```
-sudo yum install wget
-sudo yum install curl
+sudo yum install -y wget
+sudo yum install -y curl
 ```
 
 5. Install NVIDIA CUDA toolkit:
@@ -30,6 +30,23 @@ nvidia-smi
 ```
 
 6. Install docker:
+If you are using CentOS 7 / RHEL 7, start from 6.1. If you are using CentOS 8 / RHEL 8, start from 6.4:
+6.1 Run:
+```sudo vi /etc/yum.repos.d/docker-ce.repo```
+6.2 Add the following contents to the `docker-ce.repo` file:
+```
+[centos-extras]
+name=Centos extras - $basearch
+baseurl=http://mirror.centos.org/centos/7/extras/x86_64
+enabled=1
+gpgcheck=1
+gpgkey=http://centos.org/keys/RPM-GPG-KEY-CentOS-7
+```
+6.3 Run:
+```
+sudo yum install -y slirp4netns fuse-overlayfs container-selinux
+```
+6.4 Install docker:
 ```
 sudo yum install -y yum-utils
 sudo yum-config-manager \
