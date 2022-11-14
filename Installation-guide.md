@@ -81,6 +81,7 @@ docker run -it -d \
     -v /data/app_data:/data/app_data \
     -v /config/ssl:/config/ssl \
     --name bioturing-ecosystem \
+    --gpus all \
     -p 443:443 \
     -p 80:80 \
     bioturing/bioturing-ecosystem:2.0.1
