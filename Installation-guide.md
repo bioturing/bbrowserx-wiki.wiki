@@ -82,6 +82,7 @@ docker run -it -d \
     -v /config/ssl:/config/ssl \
     --name bioturing-ecosystem \
     --gpus all \
+    --shm-size=64gb \
     -p 443:443 \
     -p 80:80 \
     bioturing/bioturing-ecosystem:2.0.1
