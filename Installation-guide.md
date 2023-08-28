@@ -67,7 +67,7 @@ sudo mkdir /data/user_data
 ```
 7. Pull the BBrowserX image.
 ```
-sudo docker pull bioturing/bioturing-ecosystem:2.0.1
+sudo docker pull bioturing/bioturing-ecosystem:2.0.5
 ```
 8. Run the docker image.
 ```
@@ -75,8 +75,11 @@ docker run -it -d \
     -e WEB_DOMAIN='<yourcompany.com>' \
     -e BIOTURING_TOKEN='<your token from BioTuring>' \
     -e SSO_DOMAINS='<your company email address, example: @bioturing.com>' \
-    -e ADMIN_USERNAME='<your admin user name>' \
-    -e ADMIN_PASSWORD='<your admin password>' \
+    -e ON_BIOTURING_K8S='FALSE' \
+    -e K8S_BUFFER_PATH='' \
+    -e N_TQ_WORKERS='4' \
+    -e K8S_TQ_ADDR='' \
+    -e K8S_LENS_TQ_ADDR='' \
     -v /data/user_data:/data/user_data \
     -v /data/app_data:/data/app_data \
     -v /config/ssl:/config/ssl \
@@ -85,7 +88,7 @@ docker run -it -d \
     --shm-size=64gb \
     -p 443:443 \
     -p 80:80 \
-    bioturing/bioturing-ecosystem:2.0.1
+    bioturing/bioturing-ecosystem:2.0.5
 ```
 Wait for a few minutes for the platform to download all of the required services.\
 After that, the BioTuring ecosystem is up and running.
