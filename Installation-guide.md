@@ -67,7 +67,7 @@ sudo mkdir /data/user_data
 ```
 7. Pull the BBrowserX image.
 ```
-sudo docker pull bioturing/bioturing-ecosystem:2.0.5
+sudo docker pull bioturing/bioturing-ecosystem:2.0.6
 ```
 8. Run the docker image.
 ```
@@ -88,7 +88,7 @@ docker run -it -d \
     --shm-size=64gb \
     -p 443:443 \
     -p 80:80 \
-    bioturing/bioturing-ecosystem:2.0.5
+    bioturing/bioturing-ecosystem:2.0.6
 ```
 Wait for a few minutes for the platform to download all of the required services.\
 After that, the BioTuring ecosystem is up and running.
