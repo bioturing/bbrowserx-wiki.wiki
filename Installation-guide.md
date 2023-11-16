@@ -2,7 +2,7 @@
 
 ## 1. Pre-Installation Requirements
 
-Before installing the BBrowserX, some pre-installation steps are required:
+Before installing the BioTuring Ecosystem, some pre-installation steps are required:
 - The system has one or multiple NVIDIA GPU(s) (at least 16 GB memory per GPU) - with Turing architecture or above.
 - The system is running Ubuntu 20.04 or above.
 - SSL certificate and a domain name for users to securely access the platform on the web browser.
@@ -65,7 +65,7 @@ sudo mount /dev/nvme2n1 /data
 sudo mkdir /data/app_data
 sudo mkdir /data/user_data
 ```
-7. Pull the BBrowserX image.
+7. Pull the BioTuring Ecosystem image.
 ```
 sudo docker pull bioturing/bioturing-ecosystem:2.0.6
 ```
@@ -95,11 +95,10 @@ After that, the BioTuring ecosystem is up and running.
 
 ## 3. Notices
 ### 3.1. Security
-- The BBrowserX platform uses HTTPS protocol to securely communicate over the network.
+- The BioTuring Ecosystem uses HTTPS protocol to securely communicate over the network.
 - All of the users need to authenticate using a BioTuring account or the company's SSO to access the platform.
 - We highly recommend setting up a private VPC network for IP restriction.
 - The data stays behind the company firewall.
-- The BBrowserX platform does not track any usage logs.
 ### 3.2. Data visibility
 - Data can be uploaded to Personal Workspace or Data Sharing group.
 - In the Personal Workspace, only the owner can see and manipulate the data she/he uploaded.
